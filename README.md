@@ -11,6 +11,7 @@
 | Service | En bref |
 |---|---|
 | [Création de sites web](https://episodetech.ch/creation-site-web) | Sites vitrines modernes, rapides et adaptés au mobile, dès 999.– |
+| [Fiche Google et Bing optimisée](https://episodetech.ch/fiche-google-bing) | Prix fixe 149.–, 100 % à distance, partout en Suisse |
 | [Dépannage informatique](https://episodetech.ch/depannage-informatique-tramelan) | À domicile dans le Jura bernois ou à distance, diagnostic gratuit |
 | [Maintenance pour entreprises](https://episodetech.ch/maintenance-informatique-entreprises) | Entretien du parc informatique des PME et indépendants |
 | [Récupération de données](https://episodetech.ch/recuperation-de-donnees) | Disque dur, SSD, clé USB ou carte SD illisible |
